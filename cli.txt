@@ -1,0 +1,20 @@
+# Pastikan kamu di root folder project
+mkdir -p lib/{pages,widgets,services,models,utils}
+
+# Pages
+mkdir -p lib/pages/{home,settings,layout,capture,result}
+touch lib/pages/home/home_page.dart
+touch lib/pages/settings/settings_page.dart
+touch lib/pages/layout/{layout_selector_page.dart,layout_editor_page.dart}
+touch lib/pages/capture/capture_page.dart
+touch lib/pages/result/result_page.dart
+
+# Widgets
+touch lib/widgets/{countdown_timer.dart,layout_preview.dart,custom_button.dart}
+
+# Services
+touch lib/services/{camera_service.dart,storage_service.dart,print_service.dart}
+
+# Models & Utils
+touch lib/models/project_settings.dart
+touch lib/utils/image_composer.dart
